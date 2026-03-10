@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Authentication System</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+<section id="login" class="screen">
+
+<h2 class="logo">My Website</h2>
+
+<form>
+
+<input type="text" placeholder="Email or Username" required>
+
+<input type="password" placeholder="Password" required>
+
+<div class="forgot">
+<a href="#">Forgot Password?</a>
+</div>
+
+<button class="btn">Login</button>
+
+<p class="switch">
+Don't have an account?
+<a href="#register">Create Account</a>
+</p>
+
+</form>
+
+</section>
+
+<section id="register" class="screen">
+
+<h2>Create Account</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<a href="#otp" class="btn">Send OTP</a>
+
+<p class="switch">
+Already have an account?
+<a href="#login">Login</a>
+</p>
+
+</form>
+
+</section>
+
+
+<section id="otp" class="screen">
+
+<h2>OTP Verification</h2>
+
+<p class="subtitle">
+Enter the OTP sent to your phone
+</p>
+
+<div class="otp-box">
+
+<input type="text" maxlength="1">
+<input type="text" maxlength="1">
+<input type="text" maxlength="1">
+<input type="text" maxlength="1">
+
+</div>
+
+<a href="#success" class="btn">Verify OTP</a>
+
+</section>
+
+<section id="success" class="screen">
+
+<h2> Verification Successful</h2>
+
+<p class="subtitle">
+Your account has been created successfully.
+</p>
+
+<a href="#login" class="btn">Go to Login</a>
+
+</section>
+
+</div>
+
+</body>
+</html>
